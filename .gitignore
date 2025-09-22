@@ -1,0 +1,16 @@
+﻿node_modules/
+**/node_modules/
+.next/
+out/
+dist/
+.vercel/
+.env
+.env.local
+.env.*.local
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+coverage/
+.cache/
+.supabase/
